@@ -135,6 +135,57 @@ I focus on writing clean, maintainable code while understanding how different pa
 ## 🚀 Featured Projects
 
 <details>
+<summary><strong>🧵 RK Stitches — E-Commerce & Custom Tailoring Platform</strong></summary>
+
+<br>
+
+**RK Stitches** is a full-stack platform where customers can book stitching services online.
+
+| Category | Details |
+| --- | --- |
+| **Stack** | React.js, Vite, Tailwind CSS, Redux Toolkit, Framer Motion, Node.js, Express.js, MongoDB, Mongoose, JWT, bcryptjs, Multer, Cloudinary |
+| **Repository** | [GitHub Repository](https://github.com/Vineeth1512/RK-STITCHES) |
+
+### Engineering Highlights
+
+* 4-step stitching booking workflow
+* Reusable measurement profiles and design image uploads
+* Order tracking with milestone updates
+* Admin and Staff modules with role-based access
+* Tailor assignment, service management and payment tracking
+
+**Live Application:** [RK Stitches](https://rk-stitches.vercel.app)
+
+</details>
+
+<br>
+
+<details>
+<summary><strong>📦 StockFlow — Multi-Tenant Inventory SaaS</strong></summary>
+
+<br>
+
+**StockFlow** helps businesses manage products, track stock levels and monitor low-stock alerts.
+
+| Category | Details |
+| --- | --- |
+| **Stack** | React 18, Vite, Tailwind CSS, Node.js, Express.js, MongoDB Atlas, Mongoose, JWT, bcryptjs, Axios |
+| **Repository** | [GitHub Repository](https://github.com/Vineeth1512/WEXA_AI_Technical_Assignment) |
+
+### Engineering Highlights
+
+* Tenant-level data isolation with JWT and organization-scoped queries
+* Compound unique index on organization ID and SKU
+* Product search and dynamic low-stock thresholds
+* Axios interceptors for token handling and session expiry
+
+**Live Application:** [StockFlow](https://frontend-sigma-three-16.vercel.app)
+
+</details>
+
+<br>
+
+<details>
 <summary><strong>🗨️ SparkChat — Real-Time Chat Application</strong></summary>
 
 <br>
@@ -148,7 +199,7 @@ I focus on writing clean, maintainable code while understanding how different pa
 | **Performance** | WebSocket-based real-time messaging                                    |
 | **Security**    | JWT authentication and protected routes                                |
 | **Impact**      | Provides users with a responsive real-time communication experience    |
-| **Repository**  | [GitHub Repository](https://github.com/Vineeth1512)                    |
+| **Repository**  | [GitHub Repository](https://github.com/Vineeth1512/chat-application-Spark-chat)                    |
 
 ### Engineering Highlights
 
@@ -180,7 +231,7 @@ A web application designed to connect blood donors and patients through authenti
 | **Performance** | Firebase-powered cloud data access                        |
 | **Security**    | Firebase Authentication and role-based access             |
 | **Impact**      | Helps patients find and contact suitable blood donors     |
-| **Repository**  | [GitHub Repository](https://github.com/Vineeth1512)       |
+| **Repository**  | [GitHub Repository](https://github.com/Vineeth1512/blood-donation)       |
 
 ### Engineering Highlights
 
@@ -213,7 +264,7 @@ A web application designed to connect blood donors and patients through authenti
 | **Performance** | API-driven client-server architecture                            |
 | **Security**    | Authentication and role-based access                             |
 | **Impact**      | Provides an interactive platform for creating and taking quizzes |
-| **Repository**  | [GitHub Repository](https://github.com/Vineeth1512)              |
+| **Repository**  | [GitHub Repository](https://github.com/Vineeth1512/quiz-app-MERN-stack-client)              |
 
 ### Engineering Highlights
 
@@ -226,6 +277,77 @@ A web application designed to connect blood donors and patients through authenti
 * Role-based application workflows
 
 **Live Application:** [Quiz Hut](https://first-quiz-hunt.vercel.app/)
+
+</details>
+
+<br>
+
+<details>
+<summary><strong>🐄 Dairy Farm — Farm Management System</strong></summary>
+
+<br>
+
+A system to manage daily dairy farm activities and sell dairy products.
+
+| Category | Details |
+| --- | --- |
+| **Stack** | HTML, CSS, JavaScript, React.js, Node.js, Express.js |
+| **Repository** | [GitHub Repository](https://github.com/Vineeth1512/dairy-farm) |
+
+### Engineering Highlights
+
+* Separate owner and customer modules
+* Animal and milk production tracking
+* Product listing, orders and profile management
+* REST APIs for users, products and orders
+
+**Live Application:** [Dairy Farm](https://dairy-farm-chi.vercel.app)
+
+</details>
+
+<br>
+
+<details>
+<summary><strong>🍲 RecipeHub — Recipe Browsing App</strong></summary>
+
+<br>
+
+A React application for browsing recipes and food details.
+
+| Category | Details |
+| --- | --- |
+| **Stack** | React.js, React Bootstrap, React Router, Axios |
+| **Repository** | [GitHub Repository](https://github.com/Vineeth1512/recipe-hub-mini-project) |
+
+### Engineering Highlights
+
+* REST API integration with Axios
+* Navigation with React Router
+* Responsive UI with React Bootstrap
+
+**Live Application:** [RecipeHub](https://recipe-hub-henna.vercel.app/)
+
+</details>
+
+<br>
+
+<details>
+<summary><strong>✅ To-Do List — Task Manager</strong></summary>
+
+<br>
+
+A simple application to manage daily tasks.
+
+| Category | Details |
+| --- | --- |
+| **Stack** | HTML, CSS, JavaScript |
+
+### Engineering Highlights
+
+* Add, complete and delete tasks
+* Dynamic interface updates with JavaScript
+
+**Live Application:** [To-Do List](https://to-do-app-javascript-vineeth.netlify.app/)
 
 </details>
 
